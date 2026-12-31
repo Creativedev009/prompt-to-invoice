@@ -1,0 +1,26 @@
+{
+  "author": "Jasmeet Saini",
+  "dependencies": {
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "description": "Type one sentence, get a clean editable invoice. Next.js, React and TypeScript, with an offline parser and optional Anthropic AI mode.",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  },
+  "license": "MIT",
+  "name": "prompt-to-invoice",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "start": "next start",
+    "test": "node --test tests/parse.test.mjs"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
